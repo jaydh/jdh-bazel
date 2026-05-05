@@ -12,7 +12,7 @@ def _srcs_aspect_impl(target, ctx):
         return []
     srcs = []
     if hasattr(ctx.rule.attr, "srcs"):
-        for src in ctx.rule.attr.deps:
+        for src in ctx.rule.attr.srcs:
             srcs.append(src.files)
     if hasattr(ctx.rule.attr, "deps"):
         for dep in ctx.rule.attr.deps:
